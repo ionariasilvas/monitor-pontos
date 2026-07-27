@@ -3,13 +3,13 @@ import smtplib
 server = smtplib.SMTP_SSL("smtp.gmail.com",465)
 
 server.login(
-    "ionaria.silvas@gmail.com",
+    "seuemail@gmail.com",
     "SENHA_DE_APLICATIVO!@#$%¨&*()"
 )
 
 server.sendmail(
-    "ionaria.silvas@gmail.com",
-    "ionaria.silvas@gmail.com",
+    "seuemail@gmail.com",
+    "seuemail@gmail.com",
     """
 Promoção encontrada!
 
